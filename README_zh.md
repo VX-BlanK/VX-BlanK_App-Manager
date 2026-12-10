@@ -1,7 +1,6 @@
 
-![[PixPin_2026-12-11_03-29-40 3.png|509]]
-
-![[PixPin_2026-12-11_03-29-51.png|514]]
+<img width="1462" height="1072" alt="PixPin_2026-12-11_03-29-40" src="https://github.com/user-attachments/assets/0a926809-c22e-4f05-bd7a-8ba712c01cf6" />
+<img width="1460" height="1072" alt="PixPin_2026-12-11_03-29-51" src="https://github.com/user-attachments/assets/98041623-f748-47ad-bdbf-83b066be18bd" />
 
 # App-Manager 使用说明
 ## 当前功能
