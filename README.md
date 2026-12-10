@@ -1,14 +1,17 @@
 # App Manager
 
-This is an application that lets you centrally manage many programs. You can open and close them quickly, launch or shut down multiple programs in bulk, and it supports being called up via hotkeys.
-Inside the centralized application manager, click a program to launch it. You may also add custom programs, adjust their order, and organize them into groups.
-
+### This is an application that lets you centrally manage many programs. You can open and close them quickly, launch or shut down multiple programs in bulk, and it supports being called up via hotkeys.
+### Inside the centralized application manager, click a program to launch it. You may also add custom programs, adjust their order, and organize them into groups.
 
 <img width="1460" height="1072" alt="PixPin_2026-12-11_03-29-51" src="https://github.com/user-attachments/assets/5e63495e-3aec-4126-808a-976631a27893" />
 <img width="1462" height="1072" alt="PixPin_2026-12-11_03-29-40" src="https://github.com/user-attachments/assets/944a3842-bb52-453e-b15c-3dea15b89550" />
 
 
-【简体中文】（README_zh.md）  [English](README_zh.md)
+<div align="center">
+
+<a href="README.md">English</a> ·
+<a href="README_zh.md">简体中文</a> ·
+</div>
 
 # App Manager User Guide
 
