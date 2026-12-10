@@ -1,9 +1,0 @@
-
-# App Manager
-This is an application that lets you centrally manage many programs. You can open and close them quickly, launch or shut down multiple programs in bulk, and it supports being called up via hotkeys.
-Inside the centralized application manager, click a program to launch it. You may also add custom programs, adjust their order, and organize them into groups.
-这是一个可以将众多程序集中管理的应用程序，快速打开，快速关闭，集中打开，集中关闭，集中管理应用程序支持快捷键呼出。
-在集中管理应用程序中点击要启动的程序即可运行，支持自定添加程序和程序排列以及群组。
-https://github.com/VX-BlanK/VX-BlanK_App-Manager/blob/main/README_en.md
-https://github.com/VX-BlanK/VX-BlanK_App-Manager/blob/main/README_zh.md
-
