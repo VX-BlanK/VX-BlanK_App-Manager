@@ -8,6 +8,8 @@ Inside the centralized application manager, click a program to launch it. You ma
 <img width="1462" height="1072" alt="PixPin_2026-12-11_03-29-40" src="https://github.com/user-attachments/assets/944a3842-bb52-453e-b15c-3dea15b89550" />
 
 
+【简体中文】（README_zh.md）  [English](README_zh.md)
+
 # App Manager User Guide
 
 ## Features
