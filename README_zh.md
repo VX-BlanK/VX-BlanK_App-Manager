@@ -1,6 +1,16 @@
+# 程序管理器
+
+### 这是一个可以将众多程序集中管理的应用程序，快速打开，快速关闭，集中打开，集中关闭，集中管理应用程序支持快捷键呼出，在集中管理应用程序中点击要启动的程序即可运行，支持自定添加程序和程序排列以及群组。
 
 <img width="1462" height="1072" alt="PixPin_2026-12-11_03-29-40" src="https://github.com/user-attachments/assets/0a926809-c22e-4f05-bd7a-8ba712c01cf6" />
 <img width="1460" height="1072" alt="PixPin_2026-12-11_03-29-51" src="https://github.com/user-attachments/assets/98041623-f748-47ad-bdbf-83b066be18bd" />
+
+<div align="center">
+
+<a href="README.md">English</a> ·
+<a href="README_zh.md">简体中文</a> ·
+</div>
+
 
 # App-Manager 使用说明
 ## 当前功能
