@@ -1,5 +1,6 @@
-<img width="1000" height="733" alt="PixPin_2026-12-11_03-29-40" src="https://github.com/user-attachments/assets/9f6970d1-a4e8-4f43-b03b-666db6fc7566" />
-<img width="1000" height="734" alt="PixPin_2026-12-11_03-29-51" src="https://github.com/user-attachments/assets/a551e415-664f-40c9-9da6-02b34a739dbc" />
+<img width="1460" height="1072" alt="PixPin_2026-12-11_03-29-51" src="https://github.com/user-attachments/assets/5e63495e-3aec-4126-808a-976631a27893" />
+<img width="1462" height="1072" alt="PixPin_2026-12-11_03-29-40" src="https://github.com/user-attachments/assets/944a3842-bb52-453e-b15c-3dea15b89550" />
+
 
 # App Manager User Guide
 
